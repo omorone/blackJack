@@ -1,0 +1,90 @@
+html, body{
+    margin: 0;
+    background-color: #2f4f30;
+    color: white;
+    min-height: 100vh;
+}
+
+.title{
+    text-align: center;
+    background-color: rgba(23, 10, 10, 0.613);
+    color: white;
+    padding: 1rem;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-family: 'Bricolage Grotesque', sans-serif;
+    /* or */
+    font-family: 'Dancing Script', cursive;
+}
+
+.carta, .cartas{
+    position: relative;
+    width: 10%;
+    left: 100px;
+    margin-left: -75px;
+}
+
+#titleBJ {
+    font-family: 'Font Name', fallback;
+    color: #adadad;
+}
+
+#oM{
+  font-size: 70%;
+}
+
+#computer-cartas, #jugador-cartas{
+    /*height: 240px; */
+    height: 100%;
+}
+
+
+h3, button {
+    font-family: 'Font Name', fallback;
+}
+
+/* 🔧 SweetAlert2 responsive adjustments */
+.swal2-popup {
+  width: 90% !important;          /* fit smaller screens */
+  max-width: 350px !important;    /* prevent being too wide */
+  font-size: 0.9rem !important;   /* smaller text for mobile */
+  border-radius: 1rem !important;
+  background-color: #ccdacf !important; /* match your table color */
+  color: white !important;
+}
+
+.swal2-title {
+  font-size: 1.2rem !important;
+  color: #1f1e1c !important; /* gold-like tone for the casino theme */
+}
+
+.swal2-select {
+  background-color: #2f4f30 !important;
+  color: white !important;
+  border: 1px solid #555 !important;
+  border-radius: 0.5rem !important;
+}
+
+.swal2-confirm {
+  background-color: #20c100 !important;
+  color: white !important;
+  border-radius: 0.5rem !important;
+  padding: 0.5rem 1.2rem !important;
+}
+
+.swal2-cancel {
+  background-color: #ff8f00 !important;
+  color: white !important;
+  border-radius: 0.5rem !important;
+  padding: 0.5rem 1.2rem !important;
+}
+
+@media (max-width: 480px) {
+  .swal2-popup {
+    width: 95% !important;
+    font-size: 0.85rem !important;
+  }
+
+  .swal2-title {
+    font-size: 1rem !important;
+  }
+}

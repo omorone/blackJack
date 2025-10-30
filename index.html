@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./assets/css/styles.css ">
+    <link rel="icon" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat&family=Dancing+Script:wght@400..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/01d0c5d349.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat&family=Dancing+Script:wght@400..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat&family=Dancing+Script:wght@400..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="title">
+    <span id="titleBJ">Blackjack</span> <i class="fa-solid fa-crown"></i> <span id="oM">By Oscar Morón</span>  
+  </header>
+
+  <!-- Control Buttons -->
+  <div class="container mt-3">
+    <div class="row text-center mb-3">
+      <div class="col">
+         <button id="rulesBtn" class="btn btn-primary">
+         <i class="fa-regular fa-file"></i> Rules
+        </button>
+        <button id="newGameBtn" class="btn btn-danger">
+          <i class="fa-regular fa-flag"></i> Restart
+        </button>
+        <button id="requestCard" class="btn btn-success">
+          <i class="fa-solid fa-plus fa-beat"></i> Hit
+        </button>
+        <button id="standBtn" class="btn btn-warning text-white">
+          <i class="fa-regular fa-hand"></i> Stand
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Player Section -->
+  <div class="container mb-4">
+    <div class="row">
+      <div class="col text-center">
+        <h3 id="playerText">
+          Player <b>score:</b> <small id="countPlayer">0</small>
+        </h3>
+        <div id="jugador-cartas" class="cards-container">
+          <img
+            class="carta"
+            id="cardPlayer"
+            src="assets/cartas/red_back.png"
+            alt="joker"
+          />
+          <img
+            class="carta"
+            id="card2Player"
+            src="assets/cartas/red_back.png"
+            alt="joker"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Computer Section -->
+  <div class="container mb-4">
+    <div class="row">
+      <div class="col text-center">
+        <h3 id="compText">
+          Computer <b>score:</b> <small id="countComputer">0</small>
+        </h3>
+        <div id="computer-cartas" class="cards-container">
+          <img
+            class="cartas"
+            id="cardComputer"
+            src="assets/cartas/grey_back.png"
+            alt="joker"
+          />
+          <img
+            class="cartas"
+            id="card2Computer"
+            src="assets/cartas/grey_back.png"
+            alt="joker"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./assets/js/underscore-min.js"></script>
+  <script type="module" src="./assets/js/main.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
